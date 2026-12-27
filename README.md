@@ -1,5 +1,7 @@
 # Abyss
 
+[![Downloads, newest release, stars and license](https://chrisdfennell.github.io/img/badges/repo/Abyss-Watchface.svg)](https://github.com/chrisdfennell/Abyss-Watchface/releases)
+
 A Subnautica-flavored **dive-computer HUD** watch face for the **Garmin tactix 8**,
 written in Monkey C for Connect IQ.
 
